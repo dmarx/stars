@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T05:42:46.379899+00:00",
+  "last_updated": "2026-11-30T06:16:14.860925+00:00",
   "repositories": {
     "McGill-NLP/VinePPO": {
       "lists": [
@@ -290190,6 +290190,60 @@
         "ids": [],
         "primary_id": null,
         "bibtex_citations": []
+      }
+    },
+    "AInVFX/ainvfx-paintaplate": {
+      "lists": [],
+      "metadata": {
+        "id": 1433703281,
+        "name": "ainvfx-paintaplate",
+        "full_name": "AInVFX/ainvfx-paintaplate",
+        "description": "A ComfyUI node pack with its frontend for VFX plates. Paint on the first frame to erase, add or relight, and the edit carries through the shot. On a blank plate, paint your fluids like smoke and fire. Export keeps the plate\u2019s own format and every untouched pixel.",
+        "url": "https://github.com/AInVFX/ainvfx-paintaplate",
+        "homepage": "www.ainvfx.com/open-source/",
+        "language": "Python",
+        "stars": 196,
+        "forks": 30,
+        "open_issues": 0,
+        "created_at": "2026-10-25T23:13:37Z",
+        "updated_at": "2026-11-30T06:09:55Z",
+        "pushed_at": "2026-11-28T14:10:44Z",
+        "starred_at": "2026-11-29T19:53:13Z"
+      },
+      "last_updated": "2026-11-30T06:16:13.399123+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": []
+      }
+    },
+    "ACE-Music/ACE-Step": {
+      "lists": [],
+      "metadata": {
+        "id": 974040574,
+        "name": "ACE-Step",
+        "full_name": "ACE-Music/ACE-Step",
+        "description": "ACE-Step: A Step Towards Music Generation Foundation Model",
+        "url": "https://github.com/ACE-Music/ACE-Step",
+        "homepage": "https://ace-step.github.io/",
+        "language": "Python",
+        "stars": 5133,
+        "forks": 676,
+        "open_issues": 156,
+        "created_at": "2025-04-28T07:03:09Z",
+        "updated_at": "2026-11-29T22:46:42Z",
+        "pushed_at": "2026-02-15T04:57:54Z",
+        "starred_at": "2025-05-08T05:46:58Z"
+      },
+      "last_updated": "2026-11-30T06:16:14.435072+00:00",
+      "arxiv": {
+        "ids": [
+          "2506.00045"
+        ],
+        "primary_id": "2506.00045",
+        "bibtex_citations": [
+          "@misc{gong2025acestep,\n\ttitle={ACE-Step: A Step Towards Music Generation Foundation Model},\n\tauthor={Junmin Gong, Wenxiao Zhao, Sen Wang, Shengyuan Xu, Jing Guo}, \n\thowpublished={\\url{https://github.com/ace-step/ACE-Step}},\n\tyear={2025},\n\tnote={GitHub repository}\n}"
+        ]
       }
     }
   },
