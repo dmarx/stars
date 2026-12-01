@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T06:16:14.860925+00:00",
+  "last_updated": "2026-12-01T14:22:06.208045+00:00",
   "repositories": {
     "McGill-NLP/VinePPO": {
       "lists": [
@@ -290244,6 +290244,87 @@
         "bibtex_citations": [
           "@misc{gong2025acestep,\n\ttitle={ACE-Step: A Step Towards Music Generation Foundation Model},\n\tauthor={Junmin Gong, Wenxiao Zhao, Sen Wang, Shengyuan Xu, Jing Guo}, \n\thowpublished={\\url{https://github.com/ace-step/ACE-Step}},\n\tyear={2025},\n\tnote={GitHub repository}\n}"
         ]
+      }
+    },
+    "allenai/olmicro": {
+      "lists": [],
+      "metadata": {
+        "id": 1466885413,
+        "name": "olmicro",
+        "full_name": "allenai/olmicro",
+        "description": null,
+        "url": "https://github.com/allenai/olmicro",
+        "homepage": null,
+        "language": "Python",
+        "stars": 161,
+        "forks": 16,
+        "open_issues": 2,
+        "created_at": "2026-11-21T19:28:13Z",
+        "updated_at": "2026-12-01T14:05:10Z",
+        "pushed_at": "2026-12-01T02:45:24Z",
+        "starred_at": "2026-12-01T07:30:48Z"
+      },
+      "last_updated": "2026-12-01T14:22:03.985231+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": [
+          "@techreport{samaga2026olmicro,\n  title       = {{Olmicro}: Scaling Down to Accelerate the Science of Language Models},\n  author      = {Yashas Samaga and Saumya Malik and Malia Morgan and Jacob Morrison and Tyler Murray and Michael Noukhovitch and Jackson Petty and Noah A. Smith and William Merrill},\n  institution = {Allen Institute for AI},\n  year        = {2026},\n  month       = nov,\n  url         = {https://allenai.org/papers/olmicro}\n}"
+        ]
+      }
+    },
+    "AMAP-ML/SkillClaw": {
+      "lists": [],
+      "metadata": {
+        "id": 1206566990,
+        "name": "SkillClaw",
+        "full_name": "AMAP-ML/SkillClaw",
+        "description": "Let Skills Evolve Collectively with Agentic Evolver ",
+        "url": "https://github.com/AMAP-ML/SkillClaw",
+        "homepage": "",
+        "language": "Python",
+        "stars": 2784,
+        "forks": 284,
+        "open_issues": 37,
+        "created_at": "2026-04-10T03:25:47Z",
+        "updated_at": "2026-12-01T07:24:13Z",
+        "pushed_at": "2026-10-21T03:55:28Z",
+        "starred_at": "2026-12-01T07:24:12Z"
+      },
+      "last_updated": "2026-12-01T14:22:04.813911+00:00",
+      "arxiv": {
+        "ids": [
+          "2604.08377"
+        ],
+        "primary_id": "2604.08377",
+        "bibtex_citations": [
+          "@article{ma2026skillclaw,\n  title={SkillClaw: Let Skills Evolve Collectively with Agentic Evolver},\n  author={Ma, Ziyu and Yang, Shidong and Ji, Yuxiang and Wang, Xucong and Wang, Yong and Hu, Yiming and Huang, Tongwen and Chu, Xiangxiang},\n  journal={arXiv preprint arXiv:2604.08377},\n  year={2026}\n}"
+        ]
+      }
+    },
+    "QuixiAI/nvdriver": {
+      "lists": [],
+      "metadata": {
+        "id": 1474889702,
+        "name": "nvdriver",
+        "full_name": "QuixiAI/nvdriver",
+        "description": null,
+        "url": "https://github.com/QuixiAI/nvdriver",
+        "homepage": null,
+        "language": "Rust",
+        "stars": 2868,
+        "forks": 282,
+        "open_issues": 44,
+        "created_at": "2026-11-27T20:42:34Z",
+        "updated_at": "2026-12-01T14:21:55Z",
+        "pushed_at": "2026-12-01T05:59:59Z",
+        "starred_at": "2026-12-01T07:21:04Z"
+      },
+      "last_updated": "2026-12-01T14:22:05.776511+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": []
       }
     }
   },
