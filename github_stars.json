@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T14:22:06.208045+00:00",
+  "last_updated": "2026-12-03T23:50:21.597836+00:00",
   "repositories": {
     "McGill-NLP/VinePPO": {
       "lists": [
@@ -290325,6 +290325,101 @@
         "ids": [],
         "primary_id": null,
         "bibtex_citations": []
+      }
+    },
+    "microsoft/FreeHand": {
+      "lists": [],
+      "metadata": {
+        "id": 1461163610,
+        "name": "FreeHand",
+        "full_name": "microsoft/FreeHand",
+        "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+        "url": "https://github.com/microsoft/FreeHand",
+        "homepage": "https://microsoft.github.io/FreeHand/",
+        "language": "Python",
+        "stars": 1097,
+        "forks": 87,
+        "open_issues": 33,
+        "created_at": "2026-11-17T09:07:41Z",
+        "updated_at": "2026-12-03T23:46:54Z",
+        "pushed_at": "2026-12-03T21:42:48Z",
+        "starred_at": "2026-12-03T21:11:43Z"
+      },
+      "last_updated": "2026-12-03T23:50:19.472870+00:00",
+      "arxiv": {
+        "ids": [
+          "2612.02442",
+          "2605.23899",
+          "2605.23904",
+          "2606.29538",
+          "2611.41901",
+          "2612.02431"
+        ],
+        "primary_id": null,
+        "bibtex_citations": [
+          "@article{zeng2026freehand,\n  title  = {Freehand: The Bitter Lesson Comes to Agent Harnesses},\n  author = {Zeng, Zezi and Zhao, Yuke and Tian, Muzhao and Yang, Yifan and Dai, Qi and Liu, Bei and Qiu, Kai\n            and Zhuang, Bohan and Zhu, Jihua and Luo, Chong},\n  journal = {arXiv preprint arXiv:2612.02442},\n  year   = {2026}\n}"
+        ]
+      }
+    },
+    "hebo1221/nano-deepseek-v4": {
+      "lists": [],
+      "metadata": {
+        "id": 1238834247,
+        "name": "nano-deepseek-v4",
+        "full_name": "hebo1221/nano-deepseek-v4",
+        "description": "A compact, readable PyTorch reference implementation of the DeepSeek-V4 architecture (Flash and Pro), in the spirit of nanoGPT. ~4,300 LOC.",
+        "url": "https://github.com/hebo1221/nano-deepseek-v4",
+        "homepage": "https://github.com/hebo1221/nano-deepseek-v4#readme",
+        "language": "Python",
+        "stars": 20,
+        "forks": 7,
+        "open_issues": 0,
+        "created_at": "2026-05-14T13:53:48Z",
+        "updated_at": "2026-12-03T02:14:57Z",
+        "pushed_at": "2026-08-14T03:12:41Z",
+        "starred_at": "2026-12-03T02:14:57Z"
+      },
+      "last_updated": "2026-12-03T23:50:20.310788+00:00",
+      "arxiv": {
+        "ids": [
+          "2606.19348"
+        ],
+        "primary_id": "2606.19348",
+        "bibtex_citations": []
+      }
+    },
+    "qlabs-eng/slowrun": {
+      "lists": [],
+      "metadata": {
+        "id": 1167277069,
+        "name": "slowrun",
+        "full_name": "qlabs-eng/slowrun",
+        "description": "100M tokens. Infinite compute. Lowest val loss wins.",
+        "url": "https://github.com/qlabs-eng/slowrun",
+        "homepage": "",
+        "language": "Python",
+        "stars": 594,
+        "forks": 92,
+        "open_issues": 16,
+        "created_at": "2026-02-26T05:51:17Z",
+        "updated_at": "2026-12-03T18:19:39Z",
+        "pushed_at": "2026-11-16T21:10:58Z",
+        "starred_at": "2026-12-03T01:23:07Z"
+      },
+      "last_updated": "2026-12-03T23:50:21.217554+00:00",
+      "arxiv": {
+        "ids": [
+          "2603.09078",
+          "1803.05407",
+          "2602.21371",
+          "2603.28254",
+          "2503.02113",
+          "2509.14786"
+        ],
+        "primary_id": null,
+        "bibtex_citations": [
+          "@misc{slowrun_2026,\n  author       = {Akshay Vegesna and Samip Dahal and Chinmay Karkar and\n                  Bishwas Mandal and Shmuel Berman and Zhiwei Xu},\n  title        = {Slowrun: Language modeling with infinite compute, fixed data},\n  year         = {2026},\n  url          = {https://github.com/qlabs-eng/slowrun}\n}"
+        ]
       }
     }
   },
