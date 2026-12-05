@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T23:50:21.597836+00:00",
+  "last_updated": "2026-12-05T06:04:06.048139+00:00",
   "repositories": {
     "McGill-NLP/VinePPO": {
       "lists": [
@@ -290420,6 +290420,106 @@
         "bibtex_citations": [
           "@misc{slowrun_2026,\n  author       = {Akshay Vegesna and Samip Dahal and Chinmay Karkar and\n                  Bishwas Mandal and Shmuel Berman and Zhiwei Xu},\n  title        = {Slowrun: Language modeling with infinite compute, fixed data},\n  year         = {2026},\n  url          = {https://github.com/qlabs-eng/slowrun}\n}"
         ]
+      }
+    },
+    "open-webui/open-terminal": {
+      "lists": [],
+      "metadata": {
+        "id": 1154879377,
+        "name": "open-terminal",
+        "full_name": "open-webui/open-terminal",
+        "description": "A remote machine API \ud83d\udc7e",
+        "url": "https://github.com/open-webui/open-terminal",
+        "homepage": "https://openterminal.sh/",
+        "language": "Python",
+        "stars": 3697,
+        "forks": 348,
+        "open_issues": 87,
+        "created_at": "2026-02-10T21:57:30Z",
+        "updated_at": "2026-12-05T01:17:51Z",
+        "pushed_at": "2026-11-29T14:56:10Z",
+        "starred_at": "2026-12-05T01:17:50Z"
+      },
+      "last_updated": "2026-12-05T06:04:03.373299+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": []
+      }
+    },
+    "earendil-works/pi": {
+      "lists": [],
+      "metadata": {
+        "id": 1035029907,
+        "name": "pi",
+        "full_name": "earendil-works/pi",
+        "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+        "url": "https://github.com/earendil-works/pi",
+        "homepage": "",
+        "language": "TypeScript",
+        "stars": 125650,
+        "forks": 16277,
+        "open_issues": 331,
+        "created_at": "2025-08-09T14:03:50Z",
+        "updated_at": "2026-12-05T05:22:27Z",
+        "pushed_at": "2026-12-05T00:08:32Z",
+        "starred_at": "2026-12-04T20:07:19Z"
+      },
+      "last_updated": "2026-12-05T06:04:04.094975+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": []
+      }
+    },
+    "MiniMax-AI/MiniMax-M4": {
+      "lists": [],
+      "metadata": {
+        "id": 1481773725,
+        "name": "MiniMax-M4",
+        "full_name": "MiniMax-AI/MiniMax-M4",
+        "description": null,
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+        "homepage": null,
+        "language": null,
+        "stars": 940,
+        "forks": 35,
+        "open_issues": 2,
+        "created_at": "2026-12-03T07:05:26Z",
+        "updated_at": "2026-12-05T05:50:31Z",
+        "pushed_at": "2026-12-04T07:22:21Z",
+        "starred_at": "2026-12-04T02:40:13Z"
+      },
+      "last_updated": "2026-12-05T06:04:04.875616+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": []
+      }
+    },
+    "nvdriver/nvdriver": {
+      "lists": [],
+      "metadata": {
+        "id": 1474889702,
+        "name": "nvdriver",
+        "full_name": "nvdriver/nvdriver",
+        "description": null,
+        "url": "https://github.com/nvdriver/nvdriver",
+        "homepage": null,
+        "language": "Rust",
+        "stars": 6701,
+        "forks": 873,
+        "open_issues": 126,
+        "created_at": "2026-11-27T20:42:34Z",
+        "updated_at": "2026-12-05T05:54:42Z",
+        "pushed_at": "2026-12-05T05:47:24Z",
+        "starred_at": "2026-12-01T07:21:04Z"
+      },
+      "last_updated": "2026-12-05T06:04:05.639677+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": []
       }
     }
   },
