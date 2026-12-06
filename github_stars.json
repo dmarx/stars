@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T06:04:06.048139+00:00",
+  "last_updated": "2026-12-06T05:53:30.172371+00:00",
   "repositories": {
     "McGill-NLP/VinePPO": {
       "lists": [
@@ -290516,6 +290516,139 @@
         "starred_at": "2026-12-01T07:21:04Z"
       },
       "last_updated": "2026-12-05T06:04:05.639677+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": []
+      }
+    },
+    "leanprover/cslib": {
+      "lists": [],
+      "metadata": {
+        "id": 1003510928,
+        "name": "cslib",
+        "full_name": "leanprover/cslib",
+        "description": "The Lean Computer Science Library (CSLib)",
+        "url": "https://github.com/leanprover/cslib",
+        "homepage": "https://www.cslib.io/",
+        "language": "Lean",
+        "stars": 873,
+        "forks": 246,
+        "open_issues": 241,
+        "created_at": "2025-06-17T08:59:32Z",
+        "updated_at": "2026-12-06T05:05:30Z",
+        "pushed_at": "2026-12-05T20:10:15Z",
+        "starred_at": "2026-12-06T05:05:29Z"
+      },
+      "last_updated": "2026-12-06T05:53:27.897866+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": []
+      }
+    },
+    "facebookresearch/vggt-omega": {
+      "lists": [],
+      "metadata": {
+        "id": 1238391754,
+        "name": "vggt-omega",
+        "full_name": "facebookresearch/vggt-omega",
+        "description": "[CVPR 2026 Oral] VGGT Omega",
+        "url": "https://github.com/facebookresearch/vggt-omega",
+        "homepage": "",
+        "language": "Python",
+        "stars": 4813,
+        "forks": 383,
+        "open_issues": 44,
+        "created_at": "2026-05-14T04:43:13Z",
+        "updated_at": "2026-12-06T04:16:27Z",
+        "pushed_at": "2026-09-22T23:55:26Z",
+        "starred_at": "2026-12-06T04:01:44Z"
+      },
+      "last_updated": "2026-12-06T05:53:28.371403+00:00",
+      "arxiv": {
+        "ids": [
+          "2605.15195"
+        ],
+        "primary_id": "2605.15195",
+        "bibtex_citations": [
+          "@misc{wang2026vggtomega,\n      title={VGGT-$\\Omega$},\n      author={Jianyuan Wang and Minghao Chen and Shangzhan Zhang and Nikita Karaev and Johannes Sch\u00f6nberger and Patrick Labatut and Piotr Bojanowski and David Novotny and Andrea Vedaldi and Christian Rupprecht},\n      year={2026},\n      eprint={2605.15195},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV},\n      url={https://arxiv.org/abs/2605.15195},\n}"
+        ]
+      }
+    },
+    "verus-lang/verus": {
+      "lists": [],
+      "metadata": {
+        "id": 419028280,
+        "name": "verus",
+        "full_name": "verus-lang/verus",
+        "description": "Verified Rust for low-level systems code",
+        "url": "https://github.com/verus-lang/verus",
+        "homepage": null,
+        "language": "Rust",
+        "stars": 4043,
+        "forks": 275,
+        "open_issues": 391,
+        "created_at": "2021-10-19T17:34:14Z",
+        "updated_at": "2026-12-06T03:50:23Z",
+        "pushed_at": "2026-12-06T05:48:07Z",
+        "starred_at": "2026-12-06T02:36:52Z"
+      },
+      "last_updated": "2026-12-06T05:53:28.835385+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": []
+      }
+    },
+    "Vinay-Umrethe/heretic": {
+      "lists": [],
+      "metadata": {
+        "id": 1102546668,
+        "name": "heretic",
+        "full_name": "Vinay-Umrethe/heretic",
+        "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+        "url": "https://github.com/Vinay-Umrethe/heretic",
+        "homepage": "https://heretic-project.org",
+        "language": "Python",
+        "stars": 751,
+        "forks": 66,
+        "open_issues": 4,
+        "created_at": "2025-11-23T16:51:33Z",
+        "updated_at": "2026-12-06T05:20:50Z",
+        "pushed_at": "2026-12-05T13:04:59Z",
+        "starred_at": "2026-12-06T02:33:25Z"
+      },
+      "last_updated": "2026-12-06T05:53:29.312387+00:00",
+      "arxiv": {
+        "ids": [
+          "2406.11717"
+        ],
+        "primary_id": "2406.11717",
+        "bibtex_citations": [
+          "@misc{heretic,\n  author = {Weidmann, Philipp Emanuel},\n  title = {Heretic: Training-free language model modification},\n  year = {2025},\n  publisher = {GitHub},\n  journal = {GitHub repository},\n  howpublished = {\\url{https://github.com/p-e-w/heretic}}\n}"
+        ]
+      }
+    },
+    "sandstorm-org/sandstorm": {
+      "lists": [],
+      "metadata": {
+        "id": 15728293,
+        "name": "sandstorm",
+        "full_name": "sandstorm-org/sandstorm",
+        "description": "Sandstorm is a self-hostable web productivity suite. It's implemented as a security-hardened web app package manager.",
+        "url": "https://github.com/sandstorm-org/sandstorm",
+        "homepage": "https://sandstorm.org",
+        "language": "JavaScript",
+        "stars": 7080,
+        "forks": 716,
+        "open_issues": 645,
+        "created_at": "2014-01-08T07:10:33Z",
+        "updated_at": "2026-12-06T05:04:32Z",
+        "pushed_at": "2026-12-05T03:48:52Z",
+        "starred_at": "2023-09-21T12:46:52Z"
+      },
+      "last_updated": "2026-12-06T05:53:29.961311+00:00",
       "arxiv": {
         "ids": [],
         "primary_id": null,
