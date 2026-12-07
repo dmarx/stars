@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T05:53:30.172371+00:00",
+  "last_updated": "2026-12-07T06:18:48.049092+00:00",
   "repositories": {
     "McGill-NLP/VinePPO": {
       "lists": [
@@ -290649,6 +290649,31 @@
         "starred_at": "2023-09-21T12:46:52Z"
       },
       "last_updated": "2026-12-06T05:53:29.961311+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": []
+      }
+    },
+    "openai/mcpfs": {
+      "lists": [],
+      "metadata": {
+        "id": 1479971891,
+        "name": "mcpfs",
+        "full_name": "openai/mcpfs",
+        "description": "MCP Filesystem Tools",
+        "url": "https://github.com/openai/mcpfs",
+        "homepage": null,
+        "language": "Rust",
+        "stars": 2666,
+        "forks": 147,
+        "open_issues": 36,
+        "created_at": "2026-12-01T22:52:12Z",
+        "updated_at": "2026-12-07T06:15:40Z",
+        "pushed_at": "2026-12-01T22:52:24Z",
+        "starred_at": "2026-12-07T06:09:20Z"
+      },
+      "last_updated": "2026-12-07T06:18:47.670512+00:00",
       "arxiv": {
         "ids": [],
         "primary_id": null,
