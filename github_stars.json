@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T06:18:48.049092+00:00",
+  "last_updated": "2026-12-09T09:44:38.167269+00:00",
   "repositories": {
     "McGill-NLP/VinePPO": {
       "lists": [
@@ -290674,6 +290674,193 @@
         "starred_at": "2026-12-07T06:09:20Z"
       },
       "last_updated": "2026-12-07T06:18:47.670512+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": []
+      }
+    },
+    "VainF/TinyFusion": {
+      "lists": [],
+      "metadata": {
+        "id": 893445699,
+        "name": "TinyFusion",
+        "full_name": "VainF/TinyFusion",
+        "description": "[CVPR 2025 Highlight] TinyFusion: Diffusion Transformers Learned Shallow",
+        "url": "https://github.com/VainF/TinyFusion",
+        "homepage": "",
+        "language": "Python",
+        "stars": 173,
+        "forks": 7,
+        "open_issues": 8,
+        "created_at": "2024-11-24T13:23:27Z",
+        "updated_at": "2026-12-09T06:04:04Z",
+        "pushed_at": "2025-12-01T19:22:51Z",
+        "starred_at": "2026-12-09T06:04:03Z"
+      },
+      "last_updated": "2026-12-09T09:44:32.913388+00:00",
+      "arxiv": {
+        "ids": [
+          "2412.01199",
+          "2402.17762",
+          "2403.03853"
+        ],
+        "primary_id": null,
+        "bibtex_citations": [
+          "@article{fang2024tinyfusion,\n  title={TinyFusion: Diffusion Transformers Learned Shallow},\n  author={Fang, Gongfan and Li, Kunjun and Ma, Xinyin and Wang, Xinchao},\n  journal={arXiv preprint arXiv:2412.01199},\n  year={2024}\n}"
+        ]
+      }
+    },
+    "ModelTC/LightX2V": {
+      "lists": [],
+      "metadata": {
+        "id": 953945624,
+        "name": "LightX2V",
+        "full_name": "ModelTC/LightX2V",
+        "description": "Lightweight Image Video Action Generation Inference Framework",
+        "url": "https://github.com/ModelTC/LightX2V",
+        "homepage": "https://x2v.light-ai.top",
+        "language": "Python",
+        "stars": 3069,
+        "forks": 314,
+        "open_issues": 221,
+        "created_at": "2025-03-24T10:27:56Z",
+        "updated_at": "2026-12-09T05:53:36Z",
+        "pushed_at": "2026-12-09T07:18:24Z",
+        "starred_at": "2026-12-09T05:53:36Z"
+      },
+      "last_updated": "2026-12-09T09:44:33.643525+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": [
+          "@misc{lightx2v,\n author = {LightX2V Contributors},\n title = {LightX2V: Light Video Generation Inference Framework},\n year = {2025},\n publisher = {GitHub},\n journal = {GitHub repository},\n howpublished = {\\url{https://github.com/ModelTC/lightx2v}},\n}"
+        ]
+      }
+    },
+    "ModelTC/LightVAE": {
+      "lists": [],
+      "metadata": {
+        "id": 1412892153,
+        "name": "LightVAE",
+        "full_name": "ModelTC/LightVAE",
+        "description": "LightVAE: Fast video VAE decoders for Wan2.1, Wan2.2, and MiniMax-H3, plus a compressed H3 reference encoder. Pretrained weights and ComfyUI workflows.",
+        "url": "https://github.com/ModelTC/LightVAE",
+        "homepage": "https://arxiv.org/abs/2610.14726",
+        "language": "Python",
+        "stars": 52,
+        "forks": 2,
+        "open_issues": 1,
+        "created_at": "2026-10-10T07:16:00Z",
+        "updated_at": "2026-12-09T05:52:49Z",
+        "pushed_at": "2026-11-25T05:40:29Z",
+        "starred_at": "2026-12-09T05:52:48Z"
+      },
+      "last_updated": "2026-12-09T09:44:34.499418+00:00",
+      "arxiv": {
+        "ids": [
+          "2610.14726"
+        ],
+        "primary_id": "2610.14726",
+        "bibtex_citations": [
+          "@misc{gu2026lightvae,\n  title={LightVAE: Towards Compact and Efficient Video Autoencoders},\n  author={Shiqiao Gu and Yang Yong and Fengjun Zhong and Ruihao Gong and Chengtao Lv and Xiangyu Fan and Lei Yang and Xianglong Liu},\n  year={2026},\n  eprint={2610.14726},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2610.14726}\n}"
+        ]
+      }
+    },
+    "kc-howe/tomato": {
+      "lists": [],
+      "metadata": {
+        "id": 1336083111,
+        "name": "tomato",
+        "full_name": "kc-howe/tomato",
+        "description": "A pure-Python implementation of the ToMATo clustering algorithm.",
+        "url": "https://github.com/kc-howe/tomato",
+        "homepage": "",
+        "language": "Python",
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-08-16T15:35:03Z",
+        "updated_at": "2026-12-08T23:36:34Z",
+        "pushed_at": "2026-12-09T06:08:44Z",
+        "starred_at": "2026-12-08T23:36:34Z"
+      },
+      "last_updated": "2026-12-09T09:44:35.286449+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": []
+      }
+    },
+    "danveloper/flash-moe": {
+      "lists": [],
+      "metadata": {
+        "id": 1185476360,
+        "name": "flash-moe",
+        "full_name": "danveloper/flash-moe",
+        "description": "Running a big model on a small laptop",
+        "url": "https://github.com/danveloper/flash-moe",
+        "homepage": null,
+        "language": "Objective-C",
+        "stars": 4589,
+        "forks": 548,
+        "open_issues": 19,
+        "created_at": "2026-03-18T16:13:13Z",
+        "updated_at": "2026-12-09T07:28:18Z",
+        "pushed_at": "2026-03-19T17:21:57Z",
+        "starred_at": "2026-12-08T17:58:11Z"
+      },
+      "last_updated": "2026-12-09T09:44:36.136102+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": []
+      }
+    },
+    "Helldez/BigMoeOnEdge": {
+      "lists": [],
+      "metadata": {
+        "id": 1296688895,
+        "name": "BigMoeOnEdge",
+        "full_name": "Helldez/BigMoeOnEdge",
+        "description": "Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.",
+        "url": "https://github.com/Helldez/BigMoeOnEdge",
+        "homepage": "",
+        "language": "C++",
+        "stars": 1492,
+        "forks": 153,
+        "open_issues": 83,
+        "created_at": "2026-07-10T16:19:44Z",
+        "updated_at": "2026-12-09T07:48:23Z",
+        "pushed_at": "2026-12-09T06:21:42Z",
+        "starred_at": "2026-12-08T17:56:33Z"
+      },
+      "last_updated": "2026-12-09T09:44:36.851014+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": []
+      }
+    },
+    "deadsoul44/perpetual": {
+      "lists": [],
+      "metadata": {
+        "id": 803330098,
+        "name": "perpetual",
+        "full_name": "deadsoul44/perpetual",
+        "description": "Perpetual is a high-performance gradient boosting machine. It delivers optimal accuracy in a single run without complex tuning through a simple budget parameter. It features out-of-the-box support for causal ML, continual learning, native calibration, and robust drift monitoring, along with Rust core and zero-copy bindings for Python and R",
+        "url": "https://github.com/deadsoul44/perpetual",
+        "homepage": "https://perpetual-ml.github.io/perpetual",
+        "language": "Rust",
+        "stars": 721,
+        "forks": 44,
+        "open_issues": 1,
+        "created_at": "2024-05-20T14:14:55Z",
+        "updated_at": "2026-12-09T08:24:34Z",
+        "pushed_at": "2026-12-08T11:10:18Z",
+        "starred_at": "2025-02-08T01:10:49Z"
+      },
+      "last_updated": "2026-12-09T09:44:37.810464+00:00",
       "arxiv": {
         "ids": [],
         "primary_id": null,
