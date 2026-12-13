@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T13:04:27.669294+00:00",
+  "last_updated": "2026-12-13T11:45:53.866725+00:00",
   "repositories": {
     "McGill-NLP/VinePPO": {
       "lists": [
@@ -290892,6 +290892,60 @@
         "bibtex_citations": [
           "@misc{ideogram-4-6-2026,\n    author={Ideogram AI},\n    title={{Ideogram 4.6 dev}},\n    year={2026},\n    howpublished={\\url{https://ideogram.ai/}},\n}"
         ]
+      }
+    },
+    "antimatter15/reverse-engineering-gemma-3n": {
+      "lists": [],
+      "metadata": {
+        "id": 989817648,
+        "name": "reverse-engineering-gemma-3n",
+        "full_name": "antimatter15/reverse-engineering-gemma-3n",
+        "description": "Reverse Engineering Gemma 3n: Google's New Edge-Optimized Language Model",
+        "url": "https://github.com/antimatter15/reverse-engineering-gemma-3n",
+        "homepage": "",
+        "language": "Python",
+        "stars": 279,
+        "forks": 18,
+        "open_issues": 3,
+        "created_at": "2025-05-24T22:17:44Z",
+        "updated_at": "2026-12-13T06:31:03Z",
+        "pushed_at": "2025-05-27T19:30:06Z",
+        "starred_at": "2026-12-13T06:31:03Z"
+      },
+      "last_updated": "2026-12-13T11:45:52.458051+00:00",
+      "arxiv": {
+        "ids": [
+          "2310.07707",
+          "2411.07501",
+          "2301.13310"
+        ],
+        "primary_id": null,
+        "bibtex_citations": []
+      }
+    },
+    "networkx/nx-parallel": {
+      "lists": [],
+      "metadata": {
+        "id": 653928546,
+        "name": "nx-parallel",
+        "full_name": "networkx/nx-parallel",
+        "description": "A networkx backend that uses joblib to run graph algorithms in parallel.",
+        "url": "https://github.com/networkx/nx-parallel",
+        "homepage": "http://networkx.org/nx-parallel/",
+        "language": "Python",
+        "stars": 72,
+        "forks": 38,
+        "open_issues": 18,
+        "created_at": "2023-06-15T03:35:23Z",
+        "updated_at": "2026-12-13T05:34:26Z",
+        "pushed_at": "2026-12-10T19:04:33Z",
+        "starred_at": "2026-12-13T05:34:25Z"
+      },
+      "last_updated": "2026-12-13T11:45:53.372633+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": []
       }
     }
   },
