@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T11:03:36.895630+00:00",
+  "last_updated": "2026-12-17T04:43:41.730696+00:00",
   "repositories": {
     "McGill-NLP/VinePPO": {
       "lists": [
@@ -291023,6 +291023,62 @@
         ],
         "primary_id": "2604.10739",
         "bibtex_citations": []
+      }
+    },
+    "IBM-Labs/pytorch-communication-benchmarks": {
+      "lists": [],
+      "metadata": {
+        "id": 795133693,
+        "name": "pytorch-communication-benchmarks",
+        "full_name": "IBM-Labs/pytorch-communication-benchmarks",
+        "description": "pytorch code examples for measuring the performance of collective communication calls in AI workloads",
+        "url": "https://github.com/IBM-Labs/pytorch-communication-benchmarks",
+        "homepage": null,
+        "language": "Python",
+        "stars": 21,
+        "forks": 4,
+        "open_issues": 1,
+        "created_at": "2024-05-02T16:44:47Z",
+        "updated_at": "2026-12-16T22:16:33Z",
+        "pushed_at": "2025-09-18T01:22:21Z",
+        "starred_at": "2025-01-15T22:34:23Z"
+      },
+      "last_updated": "2026-12-17T04:43:40.465623+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": []
+      }
+    },
+    "IBM-Labs/Dromedary": {
+      "lists": [],
+      "metadata": {
+        "id": 635924825,
+        "name": "Dromedary",
+        "full_name": "IBM-Labs/Dromedary",
+        "description": "Dromedary: towards helpful, ethical and reliable LLMs.",
+        "url": "https://github.com/IBM-Labs/Dromedary",
+        "homepage": "",
+        "language": "Python",
+        "stars": 1133,
+        "forks": 88,
+        "open_issues": 4,
+        "created_at": "2023-05-03T18:50:14Z",
+        "updated_at": "2026-12-16T21:58:59Z",
+        "pushed_at": "2025-09-18T00:08:16Z",
+        "starred_at": "2023-05-09T17:41:37Z"
+      },
+      "last_updated": "2026-12-17T04:43:41.442271+00:00",
+      "arxiv": {
+        "ids": [
+          "2305.03047",
+          "2305.15717",
+          "2307.09288"
+        ],
+        "primary_id": null,
+        "bibtex_citations": [
+          "@inproceedings{sun2023principle,\n      title = {Principle-Driven Self-Alignment of Language Models from Scratch with Minimal Human Supervision},\n      author = {Sun, Zhiqing and Shen, Yikang and Zhou, Qinhong and Zhang, Hongxin and Chen, Zhenfang and Cox, David and Yang, Yiming and Gan, Chuang},\n      booktitle = {Thirty-seventh Conference on Neural Information Processing Systems},\n      year = {2023},\n      url = {https://openreview.net/forum?id=p40XRfBX96},\n}"
+        ]
       }
     }
   },
