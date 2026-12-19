@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T04:43:41.730696+00:00",
+  "last_updated": "2026-12-19T03:55:43.313504+00:00",
   "repositories": {
     "McGill-NLP/VinePPO": {
       "lists": [
@@ -291078,6 +291078,35 @@
         "primary_id": null,
         "bibtex_citations": [
           "@inproceedings{sun2023principle,\n      title = {Principle-Driven Self-Alignment of Language Models from Scratch with Minimal Human Supervision},\n      author = {Sun, Zhiqing and Shen, Yikang and Zhou, Qinhong and Zhang, Hongxin and Chen, Zhenfang and Cox, David and Yang, Yiming and Gan, Chuang},\n      booktitle = {Thirty-seventh Conference on Neural Information Processing Systems},\n      year = {2023},\n      url = {https://openreview.net/forum?id=p40XRfBX96},\n}"
+        ]
+      }
+    },
+    "team-odsi/Surya": {
+      "lists": [],
+      "metadata": {
+        "id": 1036434244,
+        "name": "Surya",
+        "full_name": "team-odsi/Surya",
+        "description": "Implementation of the Surya Foundation Model and Downstream Tasks for Heliophysics",
+        "url": "https://github.com/team-odsi/Surya",
+        "homepage": null,
+        "language": "Jupyter Notebook",
+        "stars": 182,
+        "forks": 51,
+        "open_issues": 6,
+        "created_at": "2025-08-12T04:36:15Z",
+        "updated_at": "2026-12-06T07:34:31Z",
+        "pushed_at": "2026-04-29T06:46:40Z",
+        "starred_at": "2025-11-12T05:38:04Z"
+      },
+      "last_updated": "2026-12-19T03:55:43.014448+00:00",
+      "arxiv": {
+        "ids": [
+          "2508.14112"
+        ],
+        "primary_id": "2508.14112",
+        "bibtex_citations": [
+          "@article{roy2025surya,\n  title={Surya: Foundation Model for Heliophysics},\n  author={Roy, Sujit and Schmude, Johannes and Lal, Rohit and Gaur, Vishal and Freitag, Marcus and Kuehnert, Julian and van Kessel, Theodore and Hegde, Dinesha V and Mu{\\~n}oz-Jaramillo, Andr{\\'e}s and Jakubik, Johannes and others},\n  journal={arXiv preprint arXiv:2508.14112},\n  year={2025}\n}"
         ]
       }
     }
