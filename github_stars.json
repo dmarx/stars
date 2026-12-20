@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T03:55:43.313504+00:00",
+  "last_updated": "2026-12-20T03:43:32.731371+00:00",
   "repositories": {
     "McGill-NLP/VinePPO": {
       "lists": [
@@ -291107,6 +291107,35 @@
         "primary_id": "2508.14112",
         "bibtex_citations": [
           "@article{roy2025surya,\n  title={Surya: Foundation Model for Heliophysics},\n  author={Roy, Sujit and Schmude, Johannes and Lal, Rohit and Gaur, Vishal and Freitag, Marcus and Kuehnert, Julian and van Kessel, Theodore and Hegde, Dinesha V and Mu{\\~n}oz-Jaramillo, Andr{\\'e}s and Jakubik, Johannes and others},\n  journal={arXiv preprint arXiv:2508.14112},\n  year={2025}\n}"
+        ]
+      }
+    },
+    "pytorch/executorch": {
+      "lists": [],
+      "metadata": {
+        "id": 463628495,
+        "name": "executorch",
+        "full_name": "pytorch/executorch",
+        "description": "On-device AI across mobile, embedded and edge for PyTorch",
+        "url": "https://github.com/pytorch/executorch",
+        "homepage": "https://executorch.ai",
+        "language": "Python",
+        "stars": 5244,
+        "forks": 1328,
+        "open_issues": 1581,
+        "created_at": "2022-02-25T17:58:31Z",
+        "updated_at": "2026-12-20T02:15:40Z",
+        "pushed_at": "2026-12-20T02:13:18Z",
+        "starred_at": "2026-12-19T21:45:22Z"
+      },
+      "last_updated": "2026-12-20T03:43:32.452615+00:00",
+      "arxiv": {
+        "ids": [
+          "2605.08195"
+        ],
+        "primary_id": "2605.08195",
+        "bibtex_citations": [
+          "@article{executorch2026,\n    title={{ExecuTorch} - A Unified {PyTorch} Solution to Run {AI} Models On-Device},\n    author={Nachin, Mergen and Desai, Digant and Jia, Sicheng Stephen and Lai, Chen and Liu, Mengwei and Szwejbka, Jacob and Alvarez, Raziel and Ascani, RJ and Bort, Dave and Candales, Manuel and\n  others},\n    journal={arXiv preprint arXiv:2605.08195},\n    url={https://arxiv.org/abs/2605.08195},\n    year={2026}\n  }"
         ]
       }
     }
