@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T03:43:32.731371+00:00",
+  "last_updated": "2026-12-24T04:56:47.838040+00:00",
   "repositories": {
     "McGill-NLP/VinePPO": {
       "lists": [
@@ -291137,6 +291137,31 @@
         "bibtex_citations": [
           "@article{executorch2026,\n    title={{ExecuTorch} - A Unified {PyTorch} Solution to Run {AI} Models On-Device},\n    author={Nachin, Mergen and Desai, Digant and Jia, Sicheng Stephen and Lai, Chen and Liu, Mengwei and Szwejbka, Jacob and Alvarez, Raziel and Ascani, RJ and Bort, Dave and Candales, Manuel and\n  others},\n    journal={arXiv preprint arXiv:2605.08195},\n    url={https://arxiv.org/abs/2605.08195},\n    year={2026}\n  }"
         ]
+      }
+    },
+    "Kentskooking/ComfyUI-MiniMaxH3-Experiment": {
+      "lists": [],
+      "metadata": {
+        "id": 1441437078,
+        "name": "ComfyUI-MiniMaxH3-Experiment",
+        "full_name": "Kentskooking/ComfyUI-MiniMaxH3-Experiment",
+        "description": "Experimental H3 nodes",
+        "url": "https://github.com/Kentskooking/ComfyUI-MiniMaxH3-Experiment",
+        "homepage": null,
+        "language": "Python",
+        "stars": 35,
+        "forks": 4,
+        "open_issues": 0,
+        "created_at": "2026-11-01T02:59:36Z",
+        "updated_at": "2026-12-24T04:39:15Z",
+        "pushed_at": "2026-12-21T19:32:42Z",
+        "starred_at": "2026-12-24T04:26:38Z"
+      },
+      "last_updated": "2026-12-24T04:56:47.547336+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": []
       }
     }
   },
