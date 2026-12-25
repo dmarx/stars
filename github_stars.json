@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T04:56:47.838040+00:00",
+  "last_updated": "2026-12-25T04:43:17.347997+00:00",
   "repositories": {
     "McGill-NLP/VinePPO": {
       "lists": [
@@ -291162,6 +291162,91 @@
         "ids": [],
         "primary_id": null,
         "bibtex_citations": []
+      }
+    },
+    "babysor/UniversalThroat": {
+      "lists": [],
+      "metadata": {
+        "id": 393571599,
+        "name": "UniversalThroat",
+        "full_name": "babysor/UniversalThroat",
+        "description": "\ud83d\ude80 Mock a throat to speak, in real-time",
+        "url": "https://github.com/babysor/UniversalThroat",
+        "homepage": "https://noizai.github.io/universal-throat/",
+        "language": "Rust",
+        "stars": 36837,
+        "forks": 5123,
+        "open_issues": 476,
+        "created_at": "2021-08-07T03:53:39Z",
+        "updated_at": "2026-12-24T16:19:16Z",
+        "pushed_at": "2026-12-24T16:50:31Z",
+        "starred_at": "2024-09-03T04:31:27Z"
+      },
+      "last_updated": "2026-12-25T04:43:15.458089+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": []
+      }
+    },
+    "Tonyiyi/FollowYourEmoji": {
+      "lists": [],
+      "metadata": {
+        "id": 823524766,
+        "name": "FollowYourEmoji",
+        "full_name": "Tonyiyi/FollowYourEmoji",
+        "description": "[SIGGRAPH Asia 2024 & IJCV 2025] Follow-Your-Emoji & Follow-Your-Emoji-Faster: This repo is the official implementation of \"Follow-Your-Emoji: Fine-Controllable and Expressive Freestyle Portrait Animation\"",
+        "url": "https://github.com/Tonyiyi/FollowYourEmoji",
+        "homepage": "",
+        "language": "Python",
+        "stars": 441,
+        "forks": 37,
+        "open_issues": 6,
+        "created_at": "2024-07-03T07:45:19Z",
+        "updated_at": "2026-12-22T08:45:19Z",
+        "pushed_at": "2025-12-22T02:42:48Z",
+        "starred_at": "2024-07-25T02:57:52Z"
+      },
+      "last_updated": "2026-12-25T04:43:16.267252+00:00",
+      "arxiv": {
+        "ids": [
+          "2406.01900"
+        ],
+        "primary_id": "2406.01900",
+        "bibtex_citations": [
+          "@article{ma2024follow,\n  title={Follow-Your-Emoji: Fine-Controllable and Expressive Freestyle Portrait Animation},\n  author={Ma, Yue and Liu, Hongyu and Wang, Hongfa and Pan, Heng and He, Yingqing and Yuan, Junkun and Zeng, Ailing and Cai, Chengfei and Shum, Heung-Yeung and Liu, Wei and others},\n  journal={arXiv preprint arXiv:2406.01900},\n  year={2024}\n}",
+          "@article{ma2025follow,\n  title={Follow-your-emoji-faster: Towards efficient, fine-controllable, and expressive freestyle portrait animation},\n  author={Ma, Yue and Yan, Zexuan and Liu, Hongyu and Wang, Hongfa and Pan, Heng and He, Yingqing and Yuan, Junkun and Zeng, Ailing and Cai, Chengfei and Shum, Heung-Yeung and others},\n  journal={arXiv preprint arXiv:2509.16630},\n  year={2025}\n}"
+        ]
+      }
+    },
+    "Tonyiyi/FollowYourPose": {
+      "lists": [],
+      "metadata": {
+        "id": 621346074,
+        "name": "FollowYourPose",
+        "full_name": "Tonyiyi/FollowYourPose",
+        "description": "[AAAI 2024] Follow-Your-Pose: This repo is the official implementation of \"Follow-Your-Pose : Pose-Guided Text-to-Video Generation using Pose-Free Videos\"   ",
+        "url": "https://github.com/Tonyiyi/FollowYourPose",
+        "homepage": "https://follow-your-pose.github.io/",
+        "language": "Python",
+        "stars": 1357,
+        "forks": 94,
+        "open_issues": 13,
+        "created_at": "2023-03-30T13:32:19Z",
+        "updated_at": "2026-12-21T19:14:24Z",
+        "pushed_at": "2024-03-20T01:44:18Z",
+        "starred_at": "2023-04-06T20:55:08Z"
+      },
+      "last_updated": "2026-12-25T04:43:17.082069+00:00",
+      "arxiv": {
+        "ids": [
+          "2304.01186",
+          "2112.10752"
+        ],
+        "primary_id": null,
+        "bibtex_citations": [
+          "@article{ma2023follow,\n  title={Follow Your Pose: Pose-Guided Text-to-Video Generation using Pose-Free Videos},\n  author={Ma, Yue and He, Yingqing and Cun, Xiaodong and Wang, Xintao and Shan, Ying and Li, Xiu and Chen, Qifeng},\n  journal={arXiv preprint arXiv:2304.01186},\n  year={2023}\n}"
+        ]
       }
     }
   },
