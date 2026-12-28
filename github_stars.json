@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T04:43:17.347997+00:00",
+  "last_updated": "2026-12-28T04:52:00.530712+00:00",
   "repositories": {
     "McGill-NLP/VinePPO": {
       "lists": [
@@ -291247,6 +291247,172 @@
         "bibtex_citations": [
           "@article{ma2023follow,\n  title={Follow Your Pose: Pose-Guided Text-to-Video Generation using Pose-Free Videos},\n  author={Ma, Yue and He, Yingqing and Cun, Xiaodong and Wang, Xintao and Shan, Ying and Li, Xiu and Chen, Qifeng},\n  journal={arXiv preprint arXiv:2304.01186},\n  year={2023}\n}"
         ]
+      }
+    },
+    "google/GNM": {
+      "lists": [],
+      "metadata": {
+        "id": 1189671154,
+        "name": "GNM",
+        "full_name": "google/GNM",
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "url": "https://github.com/google/GNM",
+        "homepage": "https://google.github.io/GNM/",
+        "language": "Python",
+        "stars": 10708,
+        "forks": 987,
+        "open_issues": 79,
+        "created_at": "2026-03-23T14:54:38Z",
+        "updated_at": "2026-12-28T04:50:35Z",
+        "pushed_at": "2026-12-21T22:18:10Z",
+        "starred_at": "2026-12-28T03:13:52Z"
+      },
+      "last_updated": "2026-12-28T04:51:57.596586+00:00",
+      "arxiv": {
+        "ids": [
+          "2607.23687"
+        ],
+        "primary_id": "2607.23687",
+        "bibtex_citations": [
+          "@article{ploumpis2026gnmhead,\n  title={GNM Head: A Generative aNthropometric Model of the human head},\n  author={Ploumpis, S. and Bednarik, J. and Zoss, G. and Guseinov, R. and Prasso, L. and Chandran, P. and Boyne, O. and Choutas, V. and Bolkart, T. and Wang, D. and Chai, M. and Qiu, D. and Winberg, S. and Rainer, G. and Bridgeman, L. and Helminger, L. and Collins, E. and Vicini, D. and Riviere, J. and Boetzel, Y. and Koumis, A. and Moschoglou, S. and Busch, J. and Herrera, C. and Still, J. and Ysebert, S. and Lincoln, P. and Escolano, S. O. and Rhemann, C. and Wood, E. and Beeler, T. and Zafeiriou, S.},\n  year={2026},\n  eprint={2607.23687},\n  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2607.23687},\n}"
+        ]
+      }
+    },
+    "mickmumpitz/mickmumpitz-studio": {
+      "lists": [],
+      "metadata": {
+        "id": 1505964571,
+        "name": "mickmumpitz-studio",
+        "full_name": "mickmumpitz/mickmumpitz-studio",
+        "description": null,
+        "url": "https://github.com/mickmumpitz/mickmumpitz-studio",
+        "homepage": null,
+        "language": "Python",
+        "stars": 96,
+        "forks": 20,
+        "open_issues": 1,
+        "created_at": "2026-12-21T17:16:14Z",
+        "updated_at": "2026-12-28T03:31:39Z",
+        "pushed_at": "2026-12-22T10:35:34Z",
+        "starred_at": "2026-12-27T22:34:30Z"
+      },
+      "last_updated": "2026-12-28T04:51:58.076774+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": []
+      }
+    },
+    "bartkw12/OneCurve-GS": {
+      "lists": [],
+      "metadata": {
+        "id": 1423723254,
+        "name": "OneCurve-GS",
+        "full_name": "bartkw12/OneCurve-GS",
+        "description": "Low-light 3D Gaussian Splatting with one shared tone curve plus one exposure per view, replacing Luminance-GS's ~255k-parameter per-view curves with 55\u201376 parameters. MEng ECE 701 research project, McMaster University.",
+        "url": "https://github.com/bartkw12/OneCurve-GS",
+        "homepage": "",
+        "language": "Python",
+        "stars": 9,
+        "forks": 0,
+        "open_issues": 1,
+        "created_at": "2026-10-17T20:39:30Z",
+        "updated_at": "2026-12-28T00:28:13Z",
+        "pushed_at": "2026-12-28T04:08:18Z",
+        "starred_at": "2026-12-27T22:31:11Z"
+      },
+      "last_updated": "2026-12-28T04:51:58.602712+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": [
+          "@misc{kowal2026onecurvegs,\n  title  = {OneCurve-GS: One Shared Tone Curve and a Per-View Exposure for Low-Light 3D Gaussian Splatting},\n  author = {Kowal, Bart},\n  year   = {2026},\n  note   = {ECE 701 research project, McMaster University}\n}",
+          "@inproceedings{cui_luminance_gs,\n  title     = {Luminance-GS: Adapting 3D Gaussian Splatting to Challenging Lighting Conditions with View-Adaptive Curve Adjustment},\n  author    = {Cui, Ziteng and Chu, Xuangeng and Harada, Tatsuya},\n  booktitle = {CVPR},\n  year      = {2025}\n}",
+          "@inproceedings{cui_aleth_nerf,\n  title     = {Aleth-NeRF: Illumination Adaptive NeRF with Concealing Field Assumption},\n  author    = {Cui, Ziteng and Gu, Lin and Sun, Xiao and Ma, Xianzheng and Qiao, Yu and Harada, Tatsuya},\n  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},\n  year      = {2024}\n}"
+        ]
+      }
+    },
+    "cuiziteng/Luminance-GS": {
+      "lists": [],
+      "metadata": {
+        "id": 942464970,
+        "name": "Luminance-GS",
+        "full_name": "cuiziteng/Luminance-GS",
+        "description": "\ud83c\udf15 [CVPR 2025] Luminance-GS: Adapting 3D Gaussian Splatting to Challenging Lighting Conditions with View-Adaptive Curve Adjustment",
+        "url": "https://github.com/cuiziteng/Luminance-GS",
+        "homepage": "",
+        "language": "Python",
+        "stars": 91,
+        "forks": 7,
+        "open_issues": 3,
+        "created_at": "2025-03-04T06:31:27Z",
+        "updated_at": "2026-12-28T00:28:22Z",
+        "pushed_at": "2026-05-13T03:47:26Z",
+        "starred_at": "2026-12-27T22:30:59Z"
+      },
+      "last_updated": "2026-12-28T04:51:59.209586+00:00",
+      "arxiv": {
+        "ids": [
+          "2504.01503",
+          "2602.18322",
+          "2408.09130"
+        ],
+        "primary_id": null,
+        "bibtex_citations": [
+          "@inproceedings{cui_luminance_gs,\n\t  title = {Luminance-GS: Adapting 3D Gaussian Splatting to Challenging Lighting Conditions with View-Adaptive Curve Adjustment},\n\t  author = {Cui, Ziteng and Chu, Xuangeng and Harada, Tatsuya},\n\t  booktitle={CVPR},\n\t  year={2025}}",
+          "@misc{cui_luminance_gs_plus_plus,\n      title={Unifying Color and Lightness Correction with View-Adaptive Curve Adjustment for Robust 3D Novel View Synthesis}, \n      author={Ziteng Cui and Shuhong Liu and Xiaoyu Dong and Xuangeng Chu and Lin Gu and Ming-Hsuan Yang and Tatsuya Harada},\n      year={2026},\n      eprint={2602.18322},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV},\n      url={https://arxiv.org/abs/2602.18322}, \n}",
+          "@inproceedings{cui_aleth_nerf,\n\t  title={Aleth-NeRF: Illumination Adaptive NeRF with Concealing Field Assumption},\n\t  author={Cui, Ziteng and Gu, Lin and Sun, Xiao and Ma, Xianzheng and Qiao, Yu and Harada, Tatsuya},\n\t  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},\n\t  year={2024}\n}"
+        ]
+      }
+    },
+    "friendlymatthew/pleasant": {
+      "lists": [],
+      "metadata": {
+        "id": 1311563032,
+        "name": "pleasant",
+        "full_name": "friendlymatthew/pleasant",
+        "description": "iterator based GPU computing",
+        "url": "https://github.com/friendlymatthew/pleasant",
+        "homepage": "https://crates.io/crates/pleasant",
+        "language": "Rust",
+        "stars": 99,
+        "forks": 2,
+        "open_issues": 1,
+        "created_at": "2026-07-25T01:24:01Z",
+        "updated_at": "2026-12-28T04:51:24Z",
+        "pushed_at": "2026-12-28T00:57:48Z",
+        "starred_at": "2026-12-27T22:19:12Z"
+      },
+      "last_updated": "2026-12-28T04:51:59.723960+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": []
+      }
+    },
+    "sokrypton/ColabFold": {
+      "lists": [],
+      "metadata": {
+        "id": 387617756,
+        "name": "ColabFold",
+        "full_name": "sokrypton/ColabFold",
+        "description": "Making Protein folding accessible to all!",
+        "url": "https://github.com/sokrypton/ColabFold",
+        "homepage": "",
+        "language": "Jupyter Notebook",
+        "stars": 3035,
+        "forks": 768,
+        "open_issues": 426,
+        "created_at": "2021-07-19T23:24:37Z",
+        "updated_at": "2026-12-27T15:43:45Z",
+        "pushed_at": "2026-12-27T13:08:05Z",
+        "starred_at": "2026-12-27T08:31:06Z"
+      },
+      "last_updated": "2026-12-28T04:52:00.295809+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": []
       }
     }
   },
