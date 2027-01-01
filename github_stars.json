@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T05:03:17.983868+00:00",
+  "last_updated": "2027-01-01T05:26:19.247032+00:00",
   "repositories": {
     "McGill-NLP/VinePPO": {
       "lists": [
@@ -291493,6 +291493,83 @@
           "2602.03120"
         ],
         "primary_id": "2602.03120",
+        "bibtex_citations": []
+      }
+    },
+    "someoneexistsontheinternet/bloom-harness": {
+      "lists": [],
+      "metadata": {
+        "id": 1430454111,
+        "name": "bloom-harness",
+        "full_name": "someoneexistsontheinternet/bloom-harness",
+        "description": "A persistent personal agent harness for macOS, with delegated workers, source-backed memory and durable execution records.",
+        "url": "https://github.com/someoneexistsontheinternet/bloom-harness",
+        "homepage": null,
+        "language": "Python",
+        "stars": 4,
+        "forks": 0,
+        "open_issues": 10,
+        "created_at": "2026-10-23T01:35:29Z",
+        "updated_at": "2027-01-01T02:25:43Z",
+        "pushed_at": "2026-12-30T10:26:28Z",
+        "starred_at": "2027-01-01T02:25:42Z"
+      },
+      "last_updated": "2027-01-01T05:26:17.495171+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
+        "bibtex_citations": []
+      }
+    },
+    "sammccallum/lfm": {
+      "lists": [],
+      "metadata": {
+        "id": 1405274743,
+        "name": "lfm",
+        "full_name": "sammccallum/lfm",
+        "description": "Langevin Flow Maps.",
+        "url": "https://github.com/sammccallum/lfm",
+        "homepage": null,
+        "language": "Python",
+        "stars": 23,
+        "forks": 2,
+        "open_issues": 1,
+        "created_at": "2026-10-05T06:43:43Z",
+        "updated_at": "2026-12-31T21:55:17Z",
+        "pushed_at": "2026-11-09T12:45:13Z",
+        "starred_at": "2026-12-31T21:55:17Z"
+      },
+      "last_updated": "2027-01-01T05:26:18.304614+00:00",
+      "arxiv": {
+        "ids": [
+          "2610.05998"
+        ],
+        "primary_id": "2610.05998",
+        "bibtex_citations": []
+      }
+    },
+    "Zefan-Cai/LastKV": {
+      "lists": [],
+      "metadata": {
+        "id": 1517592779,
+        "name": "LastKV",
+        "full_name": "Zefan-Cai/LastKV",
+        "description": null,
+        "url": "https://github.com/Zefan-Cai/LastKV",
+        "homepage": null,
+        "language": "Python",
+        "stars": 788,
+        "forks": 97,
+        "open_issues": 7,
+        "created_at": "2026-12-30T04:50:30Z",
+        "updated_at": "2027-01-01T05:17:46Z",
+        "pushed_at": "2026-12-30T06:27:55Z",
+        "starred_at": "2026-12-31T16:20:11Z"
+      },
+      "last_updated": "2027-01-01T05:26:18.968590+00:00",
+      "arxiv": {
+        "ids": [],
+        "primary_id": null,
         "bibtex_citations": []
       }
     }
